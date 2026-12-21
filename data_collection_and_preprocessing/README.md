@@ -1,0 +1,1 @@
+This folder contains the scripts used for image acquisition, focus-measure computation, reference-focus determination, bidirectional image pairing, feature extraction and generation of machine learning datasets.
